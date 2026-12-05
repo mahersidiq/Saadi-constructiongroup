@@ -16,6 +16,14 @@ const servicesListSchema = {
     url: `https://www.saadiconstructiongroup.com/services/${service.slug}`,
   })),
 };
+
+const servicesFaqs = [
+  { question: 'Which service do I need if I own a lot and want a custom home?', answer: 'Custom Home Design-Build. We handle architectural plans, structural engineering, permits, and construction under one contract. If you already have finished plans from your own architect, New Home Construction is the better fit — we engineer, permit, and build from your drawings.' },
+  { question: 'Can I hire you just for plans and permits?', answer: 'Yes. Plans, Permits & Engineering is available as a standalone service. You get a permit-ready drawing set, soil report, PE-stamped foundation design, and the permit submittal, and you can build with any licensed contractor.' },
+  { question: 'Do you do remodels or additions?', answer: 'No. Saadi Construction Group builds new homes — ground-up custom homes, including tear-down and rebuild on existing lots. We do not take remodeling or addition work.' },
+  { question: 'What is owner-side construction management?', answer: 'You already have a builder and want an experienced construction professional on your side: reviewing the contract and budget, checking draws against progress, tracking the schedule, and inspecting quality at key stages. We do not build the home under this service; we represent you.' },
+  { question: 'What areas do you build in?', answer: 'Greater Houston: Inner Loop neighborhoods such as Memorial, River Oaks, Bellaire, West University, Tanglewood, and the Heights, plus Katy, Sugar Land, Missouri City, Pearland, League City, Cypress, Spring, The Woodlands, Conroe, Pasadena, and Baytown.' },
+];
 ---
 
 <Layout
@@ -25,18 +33,19 @@ const servicesListSchema = {
   canonicalUrl="https://www.saadiconstructiongroup.com/services"
   pageType="CollectionPage"
   ogImage="/images/p2-exterior-front.png"
-  ogImageAlt="Completed Houston custom home front elevation at dusk"
+  ogImageAlt="Rendering of a Houston custom home design concept at dusk"
   breadcrumbs={[
     { name: 'Home', href: '/' },
     { name: 'Services', href: '/services' },
   ]}
+  faqs={servicesFaqs}
   jsonLd={servicesListSchema}
 >
   <!-- Hero Section with authentic exterior elevation -->
   <section class="relative min-h-[62vh] flex items-end overflow-hidden bg-[#1c1917] text-[#fffdf8] pt-36 pb-16">
     <img
       src="/images/p2-exterior-front.png"
-      alt="Completed Houston custom home front elevation at dusk"
+      alt="Rendering of a Houston custom home design concept at dusk"
       class="absolute inset-0 h-full w-full object-cover opacity-40"
       loading="eager"
     />
@@ -131,6 +140,37 @@ const servicesListSchema = {
               ))}
             </ul>
           </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#fbf9f5] py-20 md:py-24 border-b border-[rgba(28,25,23,0.08)]">
+    <div class="container-main max-w-4xl">
+      <p class="font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8c6d46] mb-3">Choosing a Service</p>
+      <h2 class="font-heading text-3xl md:text-4xl font-medium text-[#1c1917] mb-6">New homes only — built around where you are today.</h2>
+      <div class="space-y-5 font-sans text-base md:text-lg text-[#1c1917]/80 leading-8">
+        <p>Saadi Construction Group is a Houston new-home builder. We build ground-up custom homes, including tear-down and rebuild on existing lots. We do not do remodels or additions. The right service depends on how far along you are.</p>
+        <p><strong>No plans yet:</strong> <a href="/services/custom-home-design-build" class="underline hover:text-[#8c6d46]">Custom Home Design-Build</a> takes you from lot review and design through engineering, permits, and construction under one contract. Larger, high-specification homes follow the same path under <a href="/services/luxury-custom-homes" class="underline hover:text-[#8c6d46]">Luxury Custom Homes</a>.</p>
+        <p><strong>Plans in hand:</strong> <a href="/services/new-home-construction" class="underline hover:text-[#8c6d46]">New Home Construction</a> builds from your architect's drawings — we coordinate the soil report, foundation engineering, and permit before we break ground.</p>
+        <p><strong>Need drawings and a permit only:</strong> <a href="/services/plans-permits-engineering" class="underline hover:text-[#8c6d46]">Plans, Permits &amp; Engineering</a> delivers a permit-ready set you can build with any licensed contractor.</p>
+        <p><strong>Already have a builder:</strong> <a href="/services/construction-management" class="underline hover:text-[#8c6d46]">Construction Management</a> puts an experienced builder on your side of the table to review budgets, draws, schedule, and quality.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#f6f3ec] py-20 md:py-24 border-b border-[rgba(28,25,23,0.08)]">
+    <div class="container-main max-w-4xl">
+      <h2 class="font-heading text-3xl md:text-4xl font-medium text-[#1c1917] mb-8">Services FAQs</h2>
+      <div class="divide-y divide-[rgba(28,25,23,0.1)] border-y border-[rgba(28,25,23,0.1)]">
+        {servicesFaqs.map((faq) => (
+          <details class="group py-6 cursor-pointer">
+            <summary class="flex items-center justify-between gap-4 list-none font-heading font-medium text-xl text-[#1c1917] group-open:text-[#8c6d46]">
+              {faq.question}
+              <span class="font-sans text-xl text-[#8c6d46] transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-4 font-sans text-sm text-[#1c1917]/75 leading-7">{faq.answer}</p>
+          </details>
         ))}
       </div>
     </div>

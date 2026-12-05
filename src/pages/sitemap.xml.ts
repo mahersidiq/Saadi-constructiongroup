@@ -3,7 +3,6 @@ export const prerender = true;
 import { allServices } from '@/data/services';
 import { serviceAreas } from '@/data/serviceAreas';
 import { publishedBlogPosts } from '@/data/blogPosts';
-import { projects } from '@/data/projects';
 import { SITE_URL } from '@/lib/seo';
 
 const SITE = SITE_URL;
@@ -21,7 +20,7 @@ const staticPages: { url: string; lastmod: string }[] = [
   { url: '/contact',        lastmod: LAUNCH_DATE },
   { url: '/services',       lastmod: '2025-12-01' },
   { url: '/service-areas',  lastmod: LAUNCH_DATE },
-  { url: '/projects',       lastmod: '2026-01-15' },
+  { url: '/projects',       lastmod: '2026-12-05' },
   { url: '/blog',           lastmod: '2026-04-01' },
   { url: '/tools',                           lastmod: LAUNCH_DATE },
   { url: '/tools/build-cost-calculator',     lastmod: LAUNCH_DATE },
@@ -35,14 +34,14 @@ const servicePages = allServices.map((s) => ({
   lastmod: '2025-12-01',
 }));
 
-const projectPages = projects.map((p) => ({
-  url: `/projects/${p.slug}`,
-  lastmod: '2026-01-15',
-}));
+// Project detail pages are design-concept renderings and are noindex,
+// so they are intentionally NOT listed in the sitemap.
+
+const CONSOLIDATION_DATE = '2026-12-05'; // guides merged into area pages, content cleanup
 
 const areaPages = serviceAreas.map((a) => ({
   url: `/service-areas/${a.slug}`,
-  lastmod: LAUNCH_DATE,
+  lastmod: a.guidePost ? CONSOLIDATION_DATE : LAUNCH_DATE,
 }));
 
 const blogPages = publishedBlogPosts.map((p) => ({
@@ -50,7 +49,7 @@ const blogPages = publishedBlogPosts.map((p) => ({
   lastmod: p.publishDate, // stable: the actual publish date from the data
 }));
 
-const allPages = [...staticPages, ...servicePages, ...projectPages, ...areaPages, ...blogPages];
+const allPages = [...staticPages, ...servicePages, ...areaPages, ...blogPages];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

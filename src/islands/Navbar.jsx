@@ -3,7 +3,7 @@ import { serviceCategories } from '@/data/services';
 
 const primaryLinks = [
   { label: 'Services', href: '/services', hasDropdown: true },
-  { label: 'Portfolio', href: '/projects' },
+  { label: 'Design Concepts', href: '/projects' },
   { label: 'Neighborhoods', href: '/service-areas' },
   { label: 'Guides', href: '/blog' },
   { label: 'Planning Tools', href: '/tools' },

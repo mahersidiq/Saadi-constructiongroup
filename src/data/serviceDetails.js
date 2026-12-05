@@ -34,6 +34,36 @@ export const serviceDetails = {
         question: 'How is design-build different from hiring an architect and contractor separately?',
         answer: 'When you hire an architect and contractor separately, you manage two contracts, two schedules, and two sets of accountability. In a design-build arrangement, one team is responsible for both — which eliminates that gap and gives you a single point of accountability if anything needs to be resolved.',
       },
+      {
+        question: 'When do I get a fixed price?',
+        answer: 'After preconstruction. A fixed price is only realistic once the lot survey, geotechnical report, architectural plans, structural engineering, and finish level are defined. Before that point we give budget ranges, and we design to your budget so the fixed number does not come as a surprise.',
+      },
+      {
+        question: 'Do I need to own a lot before we start?',
+        answer: 'No. Many owners start before closing on a lot. We can review a lot you are considering for setbacks, deed restrictions, floodplain status, utilities, drainage, and soil risk so you know what it will cost to build on before you buy it.',
+      },
+      {
+        question: 'How long does a design-build custom home take in Houston?',
+        answer: 'Plan on roughly 4–7 months of preconstruction (design, engineering, HOA or ARC review, and permitting) and 10–16 months of construction, depending on size, site, jurisdiction, and selections. Our timeline estimator gives a range for your specific scope.',
+      },
+      {
+        question: 'Who owns the plans?',
+        answer: 'Plan ownership and licensing are set out in the design-build agreement. Ask about it before you sign with any builder — it matters if you ever need to change contractors or reuse the design.',
+      },
+    ],
+    process: [
+      { title: 'Consultation and lot review', body: 'We meet, walk the lot (or the lot you are considering), and talk through program, style, size, and budget. We check setbacks, deed restrictions, HOA or ARC rules, floodplain status, utilities, and drainage so problems surface before design money is spent.' },
+      { title: 'Preconstruction agreement', body: 'Design and engineering start under a preconstruction agreement. This covers survey, geotechnical soil borings, schematic design, and early budgeting — the information needed to price the home accurately.' },
+      { title: 'Design to budget', body: 'The architect develops the floor plan and elevations while we price as we go. If a design choice pushes the budget, you see it during design — not after the plans are finished.' },
+      { title: 'Engineering and permits', body: 'Structural engineering sizes the post-tensioned slab and framing from the soil report and plans. We assemble the permit set, submit to the City of Houston or the county or city with jurisdiction, and answer review comments.' },
+      { title: 'Fixed-price construction contract', body: 'With plans, engineering, and finish level defined, we issue the construction contract with a defined scope, allowances, schedule, and draw schedule tied to construction milestones.' },
+      { title: 'Construction and owner updates', body: 'Foundation, framing, rough-ins, insulation, drywall, finishes. You get regular updates with photos, schedule status, and upcoming selection deadlines, and you walk the house at key inspections.' },
+      { title: 'Closeout and warranty', body: 'Final inspections, certificate of occupancy where the jurisdiction issues one, punch list, owner orientation, and warranty documentation per the contract.' },
+    ],
+    pricing: [
+      'Houston custom homes in 2026 generally fall between $250 and $900+ per square foot depending on finish level, site conditions, and structural complexity. The biggest swings come from soil and foundation design, drainage and floodplain requirements, exterior cladding, window packages, and interior finish level.',
+      'Land, pools, landscaping, furniture, window treatments, and utility or MUD impact fees are usually separate from the house price. Your contract spells out exactly what is in and out of scope, and what is carried as an allowance.',
+      'Use the build cost calculator for a planning range, then bring the number to a consultation — we will tell you plainly whether your program and budget line up.',
     ],
     relatedSlugs: ['luxury-custom-homes', 'new-home-construction', 'plans-permits-engineering'],
   },
@@ -116,46 +146,9 @@ export const serviceDetails = {
         answer: 'No. Saadi Construction Group handles permit submission and tracking as part of our standard service. We prepare permit drawings, submit to the appropriate jurisdiction, and manage the review process through approval.',
       },
     ],
-    relatedSlugs: ['custom-home-design-build', 'plans-permits-engineering', 'home-additions-expansions'],
+    relatedSlugs: ['custom-home-design-build', 'plans-permits-engineering', 'construction-management'],
   },
 
-  'home-additions-expansions': {
-    title: 'Home Additions & Expansions in Houston TX',
-    category: 'Construction',
-    subheadline: 'Room additions, second-story builds, garage conversions, and ADUs — engineered, permitted, and built right.',
-    metaTitle: 'Home Additions & Expansions Houston TX | Saadi Construction Group',
-    metaDescription: 'Room additions, second-story expansions, and garage conversions in Houston TX. Saadi Construction Group manages plans, structural engineering, permits, and construction — one contract.',
-    keywords: 'home additions Houston TX, room addition contractor Houston, second story addition Houston, garage conversion Houston',
-    whatIsIt: [
-      'Saadi Construction Group builds home additions and expansions across Greater Houston — room additions, second-story builds, garage conversions, and accessory dwelling units (ADUs). Every addition project includes structural engineering to properly tie the new construction into your existing home, city permit submission, and full construction delivery under one contract.',
-      'Home additions are more structurally complex than new construction because new work must integrate with an existing foundation, framing, and MEP system. Getting that tie-in right requires proper structural engineering and experienced framing crews — not a contractor who treats an addition like a standalone box.',
-    ],
-    includes: [
-      'Structural engineering for addition-to-existing connection points',
-      'Architectural drawings and permit submission',
-      'Foundation extension or new footings as required',
-      'Framing, roofing, and exterior to match existing structure',
-      'MEP extension and tie-in — HVAC, electrical, plumbing',
-      'Interior finishes matching or complementing existing home',
-      'Final inspection and certificate of occupancy',
-    ],
-    bestFor: 'Homeowners who want to expand their existing home — adding a bedroom, expanding a kitchen, building a second story, converting a garage, or adding a detached ADU — without moving.',
-    faqs: [
-      {
-        question: 'Do you handle structural engineering for home additions in Houston?',
-        answer: 'Yes. Every addition we build includes structural engineering to design the connection between the new structure and your existing home — foundation tie-ins, load bearing modifications, and roof structure changes are all engineered before construction begins.',
-      },
-      {
-        question: 'How much does a structural home addition cost in Houston TX?',
-        answer: 'Major structural additions, second-story expansions, and primary suite wings in Houston typically range from $250 to $425 per square foot depending on foundation tie-in engineering, roofline integration, and MEP complexity. We provide a detailed scope review within 5 business days of a site evaluation.',
-      },
-      {
-        question: 'Do I need a permit for a home addition in Houston?',
-        answer: 'Yes. Any structural addition in Houston and surrounding municipalities requires building permits. Saadi Construction Group prepares permit drawings, submits to the appropriate jurisdiction, and manages the review and inspection process — you do not handle any of that yourself.',
-      },
-    ],
-    relatedSlugs: ['new-home-construction', 'plans-permits-engineering', 'construction-management'],
-  },
 
   'plans-permits-engineering': {
     title: 'Residential Plans, Permits & Engineering in Houston TX',
@@ -169,7 +162,7 @@ export const serviceDetails = {
       'Most homeowners underestimate how much time, coordination, and expertise the pre-construction phase requires. Architectural drawings must meet code. Structural engineering must reflect actual soil and loading conditions. Permit packages must be complete and correctly formatted for the jurisdiction or they come back for correction — adding weeks to your schedule. We manage all of it.',
     ],
     includes: [
-      'Architectural plan production for residential new construction or additions',
+      'Architectural plan production for new residential construction',
       'Structural engineering — foundation, framing, lateral, and load design',
       'Soil report review and foundation recommendation',
       'City and county permit package preparation and submission',
@@ -180,7 +173,7 @@ export const serviceDetails = {
     faqs: [
       {
         question: 'Do you produce architectural plans for custom homes in Houston?',
-        answer: 'Yes. Saadi Construction Group coordinates architectural plan production for new homes, additions, and design-build projects. Plans are produced to meet Houston area building code requirements and formatted for permit submission to the appropriate jurisdiction.',
+        answer: 'Yes. Saadi Construction Group coordinates architectural plan production for new homes and design-build projects. Plans are produced to meet Houston area building code requirements and formatted for permit submission to the appropriate jurisdiction.',
       },
       {
         question: 'How long does the permit process take for a new home in Houston?',

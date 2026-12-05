@@ -16,7 +16,7 @@ export const DEFAULT_KEYWORDS =
 
 export const DEFAULT_OG_IMAGE = '/images/saadi-custom-home-exterior.jpg';
 export const DEFAULT_OG_IMAGE_ALT =
-  'Architectural luxury custom residence in Memorial Houston built by Saadi Construction Group';
+  'Rendering of a luxury custom home design concept for a Memorial Houston lot';
 
 export const BUSINESS_INFO = {
   name: SITE_NAME,
@@ -33,7 +33,7 @@ export const BUSINESS_INFO = {
     '@type': 'Person',
     '@id': `${SITE_URL}/#founder`,
     name: 'Maher Sidiq',
-    jobTitle: 'Principal & Master Builder',
+    jobTitle: 'Founder & Principal',
     worksFor: { '@id': `${SITE_URL}/#organization` },
   },
   address: {
@@ -70,14 +70,11 @@ export const BUSINESS_INFO = {
     { '@type': 'AdministrativeArea', name: 'The Woodlands, TX' },
     { '@type': 'City', name: 'Sugar Land, TX' },
     { '@type': 'City', name: 'Katy, TX' },
-    { '@type': 'City', name: 'Fulshear, TX' },
     { '@type': 'City', name: 'Pearland, TX' },
     { '@type': 'City', name: 'League City, TX' },
-    { '@type': 'City', name: 'Friendswood, TX' },
     { '@type': 'City', name: 'Conroe, TX' },
     { '@type': 'City', name: 'Spring, TX' },
     { '@type': 'AdministrativeArea', name: 'Cypress, TX' },
-    { '@type': 'AdministrativeArea', name: 'Kingwood, Houston TX' },
   ],
 };
 
@@ -186,16 +183,6 @@ export function buildOrganizationSchema() {
             url: `${SITE_URL}/services/new-home-construction`,
             description:
               'Ground-up residential construction on homeowner lots across Greater Houston with fixed-price contracts.',
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: {
-            '@type': 'Service',
-            name: 'Home Additions & Structural Expansions',
-            url: `${SITE_URL}/services/home-additions-expansions`,
-            description:
-              'Engineered second-story additions, primary suite wings, and structural expansions in Houston TX.',
           },
         },
         {
