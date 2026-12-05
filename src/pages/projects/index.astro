@@ -9,8 +9,8 @@ const styles = ['All', ...Array.from(new Set(projects.map((p) => p.style)))];
 const portfolioListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Saadi Construction Group Custom Home Portfolio',
-  description: 'Completed luxury custom homes across Memorial, River Oaks, West University Place, and The Woodlands in Houston, TX.',
+  name: 'Saadi Construction Group Custom Home Design Concepts',
+  description: 'Architectural renderings of custom home design concepts for Greater Houston lots. These are concepts, not completed projects.',
   itemListElement: projects.map((project, index) => ({
     '@type': 'ListItem',
     position: index + 1,
@@ -21,16 +21,16 @@ const portfolioListSchema = {
 ---
 
 <Layout
-  title="Custom Home Portfolio | Saadi Construction Group Houston"
-  description="Browse luxury custom homes across Memorial, River Oaks, West University Place, and The Woodlands by Saadi Construction Group. Architecture, engineering, permitting, and construction under one contract."
-  keywords="custom home projects Houston, custom home builder portfolio Houston TX, luxury custom homes Houston, Memorial custom home builder"
+  title="Custom Home Design Concepts | Saadi Construction Group Houston"
+  description="Custom home design concepts for Greater Houston lots — contemporary, farmhouse, transitional, French country, and modern styles. Renderings of homes we can design and build under one contract."
+  keywords="custom home design concepts Houston, custom home styles Houston TX, luxury custom home design Houston"
   canonicalUrl="https://www.saadiconstructiongroup.com/projects"
   pageType="CollectionPage"
   ogImage="/images/p8-exterior-front.png"
   ogImageAlt="Contemporary Houston custom home front exterior elevation at dusk"
   breadcrumbs={[
     { name: 'Home', href: '/' },
-    { name: 'Projects', href: '/projects' },
+    { name: 'Design Concepts', href: '/projects' },
   ]}
   jsonLd={portfolioListSchema}
 >
@@ -48,14 +48,14 @@ const portfolioListSchema = {
         <div class="flex items-center gap-3 mb-4">
           <span class="h-px w-8 bg-[#dfc8a7]"></span>
           <p class="font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-[#dfc8a7]">
-            Architectural Monograph
+            Design Concepts
           </p>
         </div>
         <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl font-medium text-[#fffdf8] leading-[1.05]">
-          Residences engineered and built for Houston living.
+          Custom home concepts designed for Houston lots.
         </h1>
         <p class="mt-5 max-w-2xl font-sans text-base md:text-lg leading-relaxed text-[#dfd7ca]/85">
-          Every residence in our portfolio is documented with verified exterior elevations, aerial site context, interior living volumes, and structural specifications.
+          These are architectural renderings of homes we can design and build — not completed Saadi Construction Group projects. Each one shows a style, a program, and the site and engineering issues a home like it would face on a real Houston lot.
         </p>
       </div>
     </div>
@@ -80,7 +80,7 @@ const portfolioListSchema = {
         ))}
       </div>
       <p class="font-sans text-xs text-[#1c1917]/60 tabular-nums" id="portfolio-count">
-        Showing all {projects.length} residences
+        Showing all {projects.length} concepts
       </p>
     </div>
   </section>

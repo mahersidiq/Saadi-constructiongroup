@@ -55,7 +55,7 @@ const resourceLinks = [
   { href: '/blog/houston-permitting-process-custom-homes', anchor: 'Houston permitting guide' },
   { href: '/tools/build-cost-calculator', anchor: 'build cost calculator' },
   { href: '/tools/timeline-estimator', anchor: 'timeline estimator' },
-  { href: '/projects', anchor: 'custom home portfolio' },
+  { href: '/projects', anchor: 'custom home design concepts' },
   { href: '/service-areas/houston', anchor: 'Houston service area' },
   { href: '/contact', anchor: 'schedule a consultation' },
 ];
@@ -79,6 +79,43 @@ const resourceLinks = [
 >
   <ServiceHero title={detail.title || service.name} subheadline={detail.subheadline} category={detail.category} />
   <ServiceIncludes includes={detail.includes} whatIsIt={detail.whatIsIt} bestFor={detail.bestFor} />
+
+  {detail.process && detail.process.length > 0 && (
+    <section class="py-20 md:py-24 bg-[#f6f3ec] border-b border-[rgba(28,25,23,0.08)]">
+      <div class="container-main max-w-4xl">
+        <p class="font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8c6d46] mb-2">How It Works</p>
+        <h2 class="font-heading text-3xl md:text-4xl font-medium text-[#1c1917] mb-10">The design-build process, step by step.</h2>
+        <ol class="space-y-8">
+          {detail.process.map((step, i) => (
+            <li class="grid grid-cols-[3rem_1fr] gap-4">
+              <span class="font-heading text-3xl text-[#8c6d46] tabular-nums">{String(i + 1).padStart(2, '0')}</span>
+              <div>
+                <h3 class="font-heading text-2xl font-medium text-[#1c1917] mb-2">{step.title}</h3>
+                <p class="font-sans text-base text-[#1c1917]/80 leading-8">{step.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  {detail.pricing && detail.pricing.length > 0 && (
+    <section class="py-20 md:py-24 bg-[#fbf9f5] border-b border-[rgba(28,25,23,0.08)]">
+      <div class="container-main max-w-4xl">
+        <p class="font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8c6d46] mb-2">Cost &amp; Scope</p>
+        <h2 class="font-heading text-3xl md:text-4xl font-medium text-[#1c1917] mb-6">What it costs and what is included.</h2>
+        {detail.pricing.map((para) => (
+          <p class="font-sans text-base md:text-lg text-[#1c1917]/80 leading-8 mb-5">{para}</p>
+        ))}
+        <p class="font-sans text-sm text-[#1c1917]/75 leading-7">
+          Related: <a href="/blog/cost-to-build-custom-home-houston" class="underline hover:text-[#8c6d46]">Houston custom home cost guide</a> ·
+          <a href="/tools/build-cost-calculator" class="underline hover:text-[#8c6d46]">build cost calculator</a> ·
+          <a href="/blog/before-buying-a-lot-houston" class="underline hover:text-[#8c6d46]">what to check before buying a lot</a>
+        </p>
+      </div>
+    </section>
+  )}
 
   {faqs.length > 0 && (
     <section class="py-20 md:py-24 bg-[#fbf9f5] border-b border-[rgba(28,25,23,0.08)]">

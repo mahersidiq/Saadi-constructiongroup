@@ -17,6 +17,7 @@ const projectSchema = {
   description: project.summary,
   url: canonical,
   image: project.images.map((image) => `https://www.saadiconstructiongroup.com${image.src}`),
+  genre: 'Architectural design concept (rendering)',
   creator: { '@type': 'Organization', name: 'Saadi Construction Group', url: 'https://www.saadiconstructiongroup.com' },
   contentLocation: { '@type': 'Place', name: project.location },
   about: project.tags,
@@ -24,12 +25,12 @@ const projectSchema = {
 
 const details = [
   ['Location / Submarket', project.location],
-  ['Construction Scope', project.tags.join(' · ')],
+  ['Status', 'Design concept (rendering) — not a completed build'],
   ['Architectural Style', project.style],
-  ['Conditioned Area', project.sqft],
-  ['Structural Materials', project.materials],
-  ['Project Timeline', project.timeline],
-  ['Geotechnical & Site Notes', project.siteNotes],
+  ['Concept Size', project.sqft],
+  ['Proposed Materials', project.materials],
+  ['Estimated Timeline', project.timeline],
+  ['Typical Site Considerations', project.siteNotes],
 ];
 
 const progressStages = [
@@ -48,15 +49,16 @@ const progressStages = [
 ---
 
 <Layout
-  title={`${project.title} | Houston Luxury Custom Home | Saadi Construction Group`}
-  description={`${project.title} — a ${project.sqft} ${project.style.toLowerCase()} custom residence built in ${project.location} by Saadi Construction Group. Structural engineering, materials, and design-build timeline.`}
+  title={`${project.title} (Design Concept) | Saadi Construction Group`}
+  description={`${project.title} — a ${project.sqft} ${project.style.toLowerCase()} custom home design concept (rendering). Proposed materials, typical site considerations, and an estimated design-build timeline.`}
+  noindex={true}
   keywords={`${project.title}, ${project.location} custom home builder, ${project.style} custom home Houston, ${project.tags.join(', ')}`}
   canonicalUrl={canonical}
   ogImage={project.coverImage}
   ogImageAlt={project.coverAlt}
   breadcrumbs={[
     { name: 'Home', href: '/' },
-    { name: 'Projects', href: '/projects' },
+    { name: 'Design Concepts', href: '/projects' },
     { name: project.title, href: `/projects/${project.slug}` },
   ]}
   jsonLd={projectSchema}
@@ -72,6 +74,9 @@ const progressStages = [
     <div class="absolute inset-0 bg-gradient-to-t from-[#1c1917] via-[#1c1917]/50 to-transparent"></div>
     <div class="relative container-main flex min-h-[75vh] items-end pb-16 pt-36">
       <div class="max-w-4xl">
+        <p class="inline-block mb-4 border border-[#dfc8a7]/60 bg-black/40 px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.2em] text-[#fffdf8]">
+          Design concept · architectural rendering · not a completed project
+        </p>
         <p class="font-mono text-xs uppercase tracking-[0.24em] text-[#dfc8a7]">
           {project.style} · {project.location}
         </p>
@@ -95,9 +100,9 @@ const progressStages = [
       <div class="grid gap-16 lg:grid-cols-12 lg:items-start">
         {/* Narrative */}
         <div class="lg:col-span-5 lg:sticky lg:top-32 space-y-6">
-          <p class="font-mono text-xs uppercase tracking-[0.24em] text-[#8c6d46]">Architectural Monograph</p>
+          <p class="font-mono text-xs uppercase tracking-[0.24em] text-[#8c6d46]">Design Concept</p>
           <h2 class="font-heading text-3xl sm:text-4xl font-medium text-[#1c1917]">
-            Design-Build Execution
+            How we would deliver it
           </h2>
           <p class="text-base sm:text-lg leading-relaxed text-[#1c1917]/80">
             {project.summary}
@@ -123,7 +128,7 @@ const progressStages = [
                 loading="lazy" 
               />
               <figcaption class="p-3 bg-[#f6f3ec] font-mono text-[10px] uppercase tracking-[0.2em] text-[#8c6d46]">
-                {image.type} Study
+                {image.type} rendering
               </figcaption>
             </figure>
           ))}
@@ -136,9 +141,9 @@ const progressStages = [
   <section class="bg-[#f6f3ec] py-24 border-t border-[rgba(28,25,23,0.08)]">
     <div class="container-main">
       <div class="max-w-2xl">
-        <p class="font-mono text-xs uppercase tracking-[0.24em] text-[#8c6d46]">Building Science & Field Data</p>
+        <p class="font-mono text-xs uppercase tracking-[0.24em] text-[#8c6d46]">Planning Notes</p>
         <h2 class="font-heading mt-3 text-3xl sm:text-4xl font-medium text-[#1c1917]">
-          Verified Engineering Specifications
+          Concept Specifications
         </h2>
       </div>
 
@@ -168,7 +173,7 @@ const progressStages = [
   {/* Construction Stages */}
   <section class="bg-[#1c1917] text-[#fffdf8] py-24 border-t border-[rgba(255,255,255,0.08)]">
     <div class="container-main">
-      <p class="font-mono text-xs uppercase tracking-[0.24em] text-[#dfc8a7]">Houston Milestone Verification</p>
+      <p class="font-mono text-xs uppercase tracking-[0.24em] text-[#dfc8a7]">How a Houston Custom Home Gets Built</p>
       <h2 class="font-heading mt-3 text-3xl sm:text-4xl font-medium text-[#fffdf8]">
         The 11-Stage Construction Sequence
       </h2>

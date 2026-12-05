@@ -213,8 +213,8 @@ export const blogPosts = [
     ],
     faqs: [
       { question: 'Is design-build cheaper than architect-first in Houston?', answer: 'For a typical recognizable Houston custom home that hits its schedule, design-build is generally 3–8% lower on total project cost. The savings come from compressed schedule, fewer change orders, and rolled-in architectural fees. Architect-first can be lower if a true competitive bid produces an aggressive winning number, but bid spreads on the same drawings are typically 15–25% which is risk on both sides.' },
-      { question: 'Can I switch from architect-first to design-build mid-project?', answer: 'Yes, but only at clean handoff points. If you have completed schematic design with an architect and are not satisfied with the bid results, a design-build builder can pick up the project, complete construction documents and engineering, value-engineer the design, and proceed under a fixed-price contract. We have done this several times in the Houston market.' },
-      { question: 'Does a design-build builder use a real architect?', answer: 'Yes. Saadi Construction Group works with licensed Texas architects on every project, either in-house or through long-standing contract relationships. The difference vs. architect-first is that the builder leads the project and contracts directly with the architect, so design intent and construction reality stay aligned from day one.' },
+      { question: 'Can I switch from architect-first to design-build mid-project?', answer: 'Yes, but only at clean handoff points. If you have completed schematic design with an architect and are not satisfied with the bid results, a design-build builder can pick up the project, complete construction documents and engineering, value-engineer the design, and proceed under a fixed-price contract.' },
+      { question: 'Does a design-build builder use a real architect?', answer: 'Yes. Saadi Construction Group contracts with licensed Texas architects on every custom home. The difference vs. architect-first is that the builder leads the project and contracts directly with the architect, so design intent and construction reality stay aligned from day one.' },
       { question: 'Which path is faster?', answer: 'Design-build is typically 3–6 months faster end-to-end because design, engineering, ARC submittal, and permit prep run in parallel rather than sequentially. On a typical 18-month project, that is meaningful schedule and financing carry savings.' },
     ],
     relatedLinks: [
@@ -396,7 +396,7 @@ export const blogPosts = [
 
   {
     slug: 'slab-foundation-considerations-houston',
-    status: 'published',
+    status: 'merged', // 301 -> /blog/soil-reports-foundations-houston (see vercel.json)
     title: 'Slab Foundation Considerations in Houston',
     category: 'Engineering',
     publishDate: '2026-02-12',
@@ -858,7 +858,7 @@ export const blogPosts = [
 
   {
     slug: 'memorial-custom-home-building-guide',
-    status: 'published',
+    status: 'merged', // 301 -> /service-areas/memorial-villages (see vercel.json)
     title: 'Memorial Custom Home Building Guide',
     category: 'Neighborhood Guide',
     publishDate: '2026-03-26',
@@ -875,7 +875,7 @@ export const blogPosts = [
         heading: 'Why Memorial Is a Premier Custom Home Market',
         body: [
           'Memorial spans roughly from Highway 6 east to the West Loop, anchored by long-established neighborhoods inside Spring Branch ISD and Houston ISD. The market is defined by mature trees, established infrastructure, the lot premiums that come with proximity to Memorial Park and downtown employment, and the school feeders that drive family relocation. Most new construction in Memorial is tear-down rebuild on existing 8,000–15,000 square foot lots — true greenfield is rare.',
-          'Saadi Construction Group works across Memorial including the Memorial Villages (Bunker Hill, Hedwig, Hunters Creek, Piney Point, Hilshire), Spring Branch East, Memorial Bend, Memorial Forest, Frostwood, and the established Memorial Drive corridor.',
+          'Saadi Construction Group builds across Memorial, including the Memorial Villages (Bunker Hill, Hedwig, Hunters Creek, Piney Point, Hilshire), Spring Branch East, Memorial Bend, Memorial Forest, Frostwood, and the established Memorial Drive corridor.',
         ],
       },
       {
@@ -928,7 +928,7 @@ export const blogPosts = [
 
   {
     slug: 'bellaire-custom-home-building-guide',
-    status: 'published',
+    status: 'merged', // 301 -> /service-areas/bellaire (see vercel.json)
     title: 'Bellaire Custom Home Building Guide',
     category: 'Neighborhood Guide',
     publishDate: '2026-04-02',
@@ -998,7 +998,7 @@ export const blogPosts = [
 
   {
     slug: 'west-university-custom-home-building-guide',
-    status: 'published',
+    status: 'merged', // 301 -> /service-areas/west-university-place (see vercel.json)
     title: 'West University Custom Home Building Guide',
     category: 'Neighborhood Guide',
     publishDate: '2026-04-09',
@@ -1221,7 +1221,7 @@ export const blogPosts = [
   },
   {
     slug: 'build-vs-remodel-houston',
-    status: 'published',
+    status: 'retired', // 301 -> /services/custom-home-design-build (see vercel.json)
     title: 'Build vs. Remodel in Houston: Which Makes More Financial Sense?',
     category: 'Cost Guide',
     publishDate: '2026-04-30',
@@ -1575,7 +1575,7 @@ export const blogPosts = [
     ],
     relatedLinks: [
       { anchor: 'Houston custom home construction', href: '/services/new-home-construction' },
-      { anchor: 'slab foundation guide', href: '/blog/slab-foundation-considerations-houston' },
+      { anchor: 'slab foundation guide', href: '/blog/soil-reports-foundations-houston' },
       { anchor: 'cost to build custom home Houston', href: '/blog/cost-to-build-custom-home-houston' },
       { anchor: 'schedule a consultation', href: '/contact' },
     ],
@@ -1702,7 +1702,7 @@ export const blogPosts = [
 
   {
     slug: 'houston-heights-custom-home-building-guide',
-    status: 'published',
+    status: 'merged', // 301 -> /service-areas/houston-heights (see vercel.json)
     title: 'Houston Heights Custom Home Building Guide',
     category: 'Area Guide',
     publishDate: '2026-06-25',
@@ -1937,7 +1937,7 @@ export const blogPosts = [
   },
   {
     slug: 'permit-delays-houston-custom-homes',
-    status: 'published',
+    status: 'merged', // 301 -> /blog/houston-permitting-process-custom-homes (see vercel.json)
     title: 'Permit Delays in Houston Custom Home Projects: Causes and Solutions',
     category: 'Process',
     publishDate: '2026-07-23',
@@ -1997,7 +1997,7 @@ export const blogPosts = [
   },
   {
     slug: 'river-oaks-custom-home-building-guide',
-    status: 'published',
+    status: 'merged', // 301 -> /service-areas/river-oaks (see vercel.json)
     title: 'River Oaks Custom Home Building Guide',
     category: 'Area Guide',
     publishDate: '2026-07-30',
@@ -2108,7 +2108,7 @@ export const blogPosts = [
       { question: 'Can I build 3 stories in Houston\'s Inner Loop?', answer: 'Yes. Three-story construction is common and accepted in Houston\'s Inner Loop. There is no residential height limit in most of the city\'s residential areas; Chapter 42 and deed restrictions govern setbacks and lot coverage, but not height in most cases. Some deed restriction districts have height limits (35–40 feet is common), which should be verified before designing a three-story home.' },
     ],
     relatedLinks: [
-      { anchor: 'Houston Heights custom home guide', href: '/blog/houston-heights-custom-home-building-guide' },
+      { anchor: 'Houston Heights custom home guide', href: '/service-areas/houston-heights' },
       { anchor: 'Houston permitting process', href: '/blog/houston-permitting-process-custom-homes' },
       { anchor: 'before buying a lot', href: '/blog/before-buying-a-lot-houston' },
       { anchor: 'schedule a consultation', href: '/contact' },
@@ -2169,7 +2169,7 @@ export const blogPosts = [
       { question: 'What is the Plasticity Index and why does it matter for my Houston foundation?', answer: 'The Plasticity Index (PI) measures how much a soil expands and contracts with moisture changes. Houston-area clays have PIs of 20–55. Higher PI means more movement. A PI above 35 requires a more heavily reinforced PT slab. A PI above 45 combined with poor drainage often requires pier supplementation. The geotechnical engineer uses the PI to recommend the appropriate foundation system and design parameters.' },
     ],
     relatedLinks: [
-      { anchor: 'slab foundation guide', href: '/blog/slab-foundation-considerations-houston' },
+      { anchor: 'slab foundation guide', href: '/blog/soil-reports-foundations-houston' },
       { anchor: 'Houston permitting process', href: '/blog/houston-permitting-process-custom-homes' },
       { anchor: 'plans, permits, and engineering', href: '/services/plans-permits-engineering' },
       { anchor: 'schedule a consultation', href: '/contact' },
@@ -2343,7 +2343,7 @@ export const blogPosts = [
     ],
     relatedLinks: [
       { anchor: 'small lot custom homes Houston', href: '/blog/small-lot-custom-homes-houston' },
-      { anchor: 'Houston Heights building guide', href: '/blog/houston-heights-custom-home-building-guide' },
+      { anchor: 'Houston Heights building guide', href: '/service-areas/houston-heights' },
       { anchor: 'custom home design-build', href: '/services/custom-home-design-build' },
       { anchor: 'schedule a consultation', href: '/contact' },
     ],
@@ -2409,7 +2409,7 @@ export const blogPosts = [
   },
   {
     slug: 'luxury-home-cost-drivers-houston',
-    status: 'published',
+    status: 'merged', // 301 -> /blog/cost-drivers-luxury-homes-houston (see vercel.json)
     title: 'What Pushes Luxury Custom Home Costs Up in Houston',
     category: 'Cost Guide',
     publishDate: '2026-09-17',
@@ -2464,7 +2464,7 @@ export const blogPosts = [
     relatedLinks: [
       { anchor: 'cost to build a custom home Houston', href: '/blog/cost-to-build-custom-home-houston' },
       { anchor: 'luxury custom homes', href: '/services/luxury-custom-homes' },
-      { anchor: 'River Oaks building guide', href: '/blog/river-oaks-custom-home-building-guide' },
+      { anchor: 'River Oaks building guide', href: '/service-areas/river-oaks' },
       { anchor: 'schedule a consultation', href: '/contact' },
     ],
   },

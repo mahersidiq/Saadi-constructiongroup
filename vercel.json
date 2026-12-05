@@ -1,9 +1,15 @@
 {
   "framework": "astro",
+  "trailingSlash": false,
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "saadiconstructiongroup.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "saadiconstructiongroup.com"
+        }
+      ],
       "destination": "https://www.saadiconstructiongroup.com/:path*",
       "permanent": true
     },
@@ -64,7 +70,82 @@
     },
     {
       "source": "/services/exterior-curb-appeal",
-      "destination": "/services",
+      "destination": "/services/new-home-construction",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-additions-expansions",
+      "destination": "/services/new-home-construction",
+      "permanent": true
+    },
+    {
+      "source": "/blog/luxury-home-cost-drivers-houston",
+      "destination": "/blog/cost-drivers-luxury-homes-houston",
+      "permanent": true
+    },
+    {
+      "source": "/blog/slab-foundation-considerations-houston",
+      "destination": "/blog/soil-reports-foundations-houston",
+      "permanent": true
+    },
+    {
+      "source": "/blog/permit-delays-houston-custom-homes",
+      "destination": "/blog/houston-permitting-process-custom-homes",
+      "permanent": true
+    },
+    {
+      "source": "/blog/build-vs-remodel-houston",
+      "destination": "/services/custom-home-design-build",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bellaire-custom-home-building-guide",
+      "destination": "/service-areas/bellaire",
+      "permanent": true
+    },
+    {
+      "source": "/blog/west-university-custom-home-building-guide",
+      "destination": "/service-areas/west-university-place",
+      "permanent": true
+    },
+    {
+      "source": "/blog/memorial-custom-home-building-guide",
+      "destination": "/service-areas/memorial-villages",
+      "permanent": true
+    },
+    {
+      "source": "/blog/river-oaks-custom-home-building-guide",
+      "destination": "/service-areas/river-oaks",
+      "permanent": true
+    },
+    {
+      "source": "/blog/houston-heights-custom-home-building-guide",
+      "destination": "/service-areas/houston-heights",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/humble",
+      "destination": "/service-areas/houston",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/kingwood",
+      "destination": "/service-areas/houston",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/friendswood",
+      "destination": "/service-areas/pearland",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/richmond",
+      "destination": "/service-areas/sugar-land",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/fulshear",
+      "destination": "/service-areas/katy",
       "permanent": true
     }
   ]

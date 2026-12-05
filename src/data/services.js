@@ -27,12 +27,6 @@ export const serviceCategories = [
         category: 'Construction',
         description: 'Ground-up residential builds on your lot. Plans, permits, site work, and full construction — one fixed-price contract, one team.',
       },
-      {
-        slug: 'home-additions-expansions',
-        name: 'Home Additions & Expansions',
-        category: 'Construction',
-        description: 'Room additions, second-story builds, and garage conversions. We handle structural engineering and permits so the addition ties in right — the first time.',
-      },
     ],
   },
   {
