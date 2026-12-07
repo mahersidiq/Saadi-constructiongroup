@@ -6,6 +6,7 @@ import AreaServices from '@/components/sections/service-areas/AreaServices.astro
 import NearbyAreas from '@/components/sections/service-areas/NearbyAreas.astro';
 import CTABanner from '@/components/sections/home/CTABanner.astro';
 import { serviceAreas } from '@/data/serviceAreas';
+import { blogPosts } from '@/data/blogPosts';
 
 export function getStaticPaths() {
   return serviceAreas.map((area) => ({
@@ -50,18 +51,23 @@ const localServiceSchema = {
   },
 };
 
-const areaFaqs = area.faqs && area.faqs.length > 0 ? area.faqs : [
+// Neighborhood building guide merged into this page (old /blog/... URL 301s here).
+const guide = area.guidePost ? blogPosts.find((p) => p.slug === area.guidePost) : null;
+const guideFaqs = guide?.faqs || [];
+
+const baseFaqs = area.faqs && area.faqs.length > 0 ? area.faqs : [
   { question: `Do you build custom homes in ${area.name}?`, answer: `Yes. Saadi Construction Group serves ${area.name} homeowners with custom home design-build, architectural plans, structural engineering, permitting, and full construction coordination.` },
   { question: `Can you help evaluate a lot in ${area.name}?`, answer: 'Yes. We review practical feasibility items such as setbacks, utilities, drainage, floodplain considerations, access, easements, soil and foundation planning, and permitting path before construction planning moves forward.' },
   { question: `Do you handle plans and permits for ${area.name} projects?`, answer: 'Yes. We coordinate architectural plans, structural engineering, permit packages, city or county submission, review comments, and construction inspections as part of our single-contract design-build process.' },
 ];
+const areaFaqs = [...baseFaqs, ...guideFaqs.filter((g) => !baseFaqs.some((b) => b.question === g.question))];
 
 const areaResourceLinks = [
   { href: '/services/custom-home-design-build', anchor: `${area.name} custom home design-build` },
   { href: '/services/plans-permits-engineering', anchor: 'plans, permits, and engineering' },
   { href: '/blog/houston-permitting-process-custom-homes', anchor: 'Houston permitting guide' },
   { href: '/tools/lot-feasibility-checklist', anchor: 'lot feasibility checklist' },
-  { href: '/projects', anchor: 'custom home portfolio' },
+  { href: '/projects', anchor: 'custom home design concepts' },
   { href: '/contact', anchor: 'schedule a consultation' },
 ];
 ---
@@ -91,6 +97,37 @@ const areaResourceLinks = [
           Local Site, Soil &amp; Permitting Context — {area.name}, TX
         </p>
         <p class="local-aeo-summary font-sans text-base md:text-lg text-[#1c1917]/80 leading-8">{area.localContent}</p>
+      </div>
+    </section>
+  )}
+
+  {guide && (
+    <section class="py-20 md:py-24 bg-[#fbf9f5] border-b border-[rgba(28,25,23,0.08)]">
+      <div class="container-main max-w-3xl">
+        <p class="font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-[#8c6d46] mb-3">
+          {area.name} Building Guide
+        </p>
+        <h2 class="font-heading text-3xl md:text-4xl font-medium text-[#1c1917] mb-6 leading-[1.12]">
+          Building a custom home in {area.name}: what to plan for.
+        </h2>
+        <p class="font-sans text-base md:text-lg text-[#1c1917]/80 leading-8 mb-12">{guide.excerpt}</p>
+        {guide.sections.map((section) => (
+          <div class="mb-10">
+            {section.heading && (
+              <h3 class="font-heading text-2xl md:text-3xl font-medium text-[#1c1917] mb-4 leading-[1.15]">{section.heading}</h3>
+            )}
+            {section.body && section.body.map((para) => (
+              <p class="font-sans text-base text-[#1c1917]/80 leading-8 mb-4">{para}</p>
+            ))}
+            {section.list && (
+              <ul class="my-5 space-y-3 border-l-2 border-[#8c6d46] pl-6">
+                {section.list.map((item) => (
+                  <li class="font-sans text-base text-[#1c1917]/80 leading-7">{item}</li>
+                ))}
+              </ul>
+            )}
+          </div>
+        ))}
       </div>
     </section>
   )}
